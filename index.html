@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Preview</title>
+<link href="https://www.cjc116.com/css/reset.css" rel="stylesheet">
+<style type="text/css">
+
+</style>
+<script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+</head>
+<body>
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>湊かなえ『暁星』人物相関図</title>
+  
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  
+  <!-- Lucide Icons CDN -->
+  <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body class="bg-slate-950 font-sans text-slate-200 antialiased">
+
+  <div class="min-h-screen p-4 md:p-8">
+    
+    <!-- 標題區 / Header -->
+    <div class="max-w-4xl mx-auto text-center mb-12">
+      <h1 class="text-3xl md:text-4xl font-black text-white mb-2 tracking-widest drop-shadow-lg">
+        湊かなえ『暁星』<span class="text-amber-400 ml-2">人物相関図</span>
+      </h1>
+      <p class="text-slate-400 text-sm md:text-base font-bold tracking-[0.2em] mt-4">
+        — 真実と虚構が交錯する悲劇の全貌 —
+      </p>
+    </div>
+
+    <div class="max-w-5xl mx-auto relative">
+      
+      <!-- 背景裝飾線條 (Desktop) / Background connection lines -->
+      <div class="hidden md:block absolute inset-0 z-0 pointer-events-none">
+        <!-- 垂直主線 -->
+        <div class="absolute left-1/2 top-[10%] bottom-[20%] w-[2px] bg-slate-800 -translate-x-1/2"></div>
+        <!-- 水平主線 -->
+        <div class="absolute top-[60%] left-[20%] right-[20%] h-[2px] bg-slate-800"></div>
+      </div>
+
+      <div class="relative z-10 flex flex-col items-center gap-8 md:gap-12">
+
+        <!-- 頂部：被害者 / Top: The Victim -->
+        <div class="w-full max-w-md bg-gradient-to-b from-slate-900 to-slate-800 border-t-4 border-red-500 rounded-2xl p-6 shadow-2xl relative">
+          <div class="absolute -top-4 left-1/2 -translate-x-1/2 bg-red-500 text-white px-4 py-1 rounded-full text-xs font-black tracking-widest whitespace-nowrap">
+            被害者 / 惨劇の核心
+          </div>
+          <div class="flex items-start gap-4 mt-2">
+            <div class="bg-slate-950 p-3 rounded-full border border-slate-700 shrink-0">
+              <i data-lucide="user" class="w-8 h-8 text-red-400"></i>
+            </div>
+            <div>
+              <h2 class="text-2xl font-black text-white tracking-widest">清水 義之<span class="text-sm text-slate-400 ml-2 font-bold">しみず よしゆき</span></h2>
+              <p class="text-amber-400 text-sm font-black mt-1">現文部科学大臣 / 文壇の重鎮</p>
+              <p class="text-slate-300 font-bold text-sm mt-3 leading-relaxed tracking-wider">
+                全国高校生総合文化祭で刺殺される。表向きは人望の厚い政治家であり作家だが、裏では新興宗教「愛光教会」と深い癒着関係にある（教会幹部）。
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <!-- 關聯箭頭：宗教勾結 -->
+        <div class="flex flex-col items-center -my-4 md:-my-6 z-20">
+          <div class="bg-slate-950 px-4 py-2 rounded-full border border-slate-700 flex items-center gap-2">
+            <i data-lucide="alert-triangle" class="w-4 h-4 text-amber-500"></i>
+            <span class="text-xs font-bold text-amber-500 tracking-widest whitespace-nowrap">深い癒着 / 利益供与</span>
+          </div>
+          <div class="w-[2px] h-8 bg-amber-500/50"></div>
+        </div>
+
+        <!-- 中心：宗教團體 / Center: The Religion -->
+        <div class="w-full max-w-sm bg-black border border-amber-500/30 rounded-2xl p-6 shadow-[0_0_30px_rgba(251,191,36,0.1)] relative text-center">
+          <h3 class="text-xl font-black text-amber-400 tracking-widest mb-2">世界博愛和光連合</h3>
+          <p class="text-slate-400 text-xs font-black tracking-widest bg-slate-900 inline-block px-3 py-1 rounded-full mb-4">
+            通称：愛光教会
+          </p>
+          <p class="text-slate-300 font-bold text-sm leading-relaxed text-left tracking-wider">
+            二人の主人公の家庭を崩壊させた新興宗教。信者は盲目的に服従し、思考停止した「ゾンビ」と化している。信者から金銭と人生を搾取し続ける。
+          </p>
+        </div>
+
+        <!-- 兩側：雙主角 / Sides: The Two Protagonists -->
+        <div class="w-full grid grid-cols-1 md:grid-cols-2 gap-8 mt-4">
+          
+          <!-- 左側：刺殺者 (第一部) / Left: The Assassin -->
+          <div class="bg-slate-900 border border-slate-700 rounded-2xl p-6 shadow-xl relative flex flex-col">
+            <div class="absolute -top-3 -left-3 bg-slate-700 text-white w-8 h-8 rounded-full flex items-center justify-center font-black shadow-lg z-10">
+              1
+            </div>
+            <div class="absolute top-4 right-4 bg-slate-800 text-slate-300 px-3 py-1 rounded-sm text-xs font-bold tracking-widest border border-slate-600">
+              第一部：真実の獄中手記
+            </div>
+            
+            <div class="mt-8">
+              <h2 class="text-3xl font-black text-white tracking-widest mb-1">永瀬 暁<span class="text-sm text-slate-400 ml-2 font-bold">ながせ あかつき</span></h2>
+              <p class="text-red-400 text-sm font-black tracking-widest mb-4">37歳 / 惨劇の犯人 / 『暁闇』の作者</p>
+              <p class="text-slate-300 font-bold text-sm leading-relaxed mb-6 tracking-wider">
+                文化祭の舞台袖から飛び出し、清水義之を刺殺。獄中で憎悪に満ちた手記を綴る。彼もまた「宗教2世」であり、家庭崩壊の深い絶望を背負っている。
+              </p>
+
+              <!-- 家庭悲劇 -->
+              <div class="bg-slate-950 rounded-xl p-4 border border-slate-800 mt-auto">
+                <h4 class="text-xs font-black text-slate-500 mb-3 tracking-widest flex items-center gap-2">
+                  <i data-lucide="heart-crack" class="w-4 h-4"></i> 永瀬家の崩壊
+                </h4>
+                <ul class="text-sm font-bold text-slate-400 space-y-2 tracking-wider">
+                  <li><span class="text-amber-400 font-black">父親：</span>著名な作家。清水の影響により、最終的に自殺に追い込まれる。</li>
+                  <li><span class="text-amber-400 font-black">母親：</span>愛光教会の熱狂的な信者。全財産と医療費までも教会に献金してしまう。</li>
+                  <li><span class="text-amber-400 font-black">弟（輝）：</span>母親が医療費を教会に寄付したため、病死する。</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+
+          <!-- 右側：目擊者 (第二部) / Right: The Writer -->
+          <div class="bg-slate-900 border border-slate-700 rounded-2xl p-6 shadow-xl relative flex flex-col">
+            <div class="absolute -top-3 -right-3 bg-slate-700 text-white w-8 h-8 rounded-full flex items-center justify-center font-black shadow-lg z-10">
+              2
+            </div>
+            <div class="absolute top-4 left-4 bg-amber-900/40 text-amber-400 px-3 py-1 rounded-sm text-xs font-bold tracking-widest border border-amber-700/50">
+              第二部：虚構の救済小説
+            </div>
+            
+            <div class="mt-8">
+              <h2 class="text-3xl font-black text-white tracking-widest mb-1">金谷 灯里<span class="text-sm text-slate-400 ml-2 font-bold">かなや あかり</span></h2>
+              <p class="text-amber-400 text-sm font-black tracking-widest mb-4">作家（ペンネーム：白金星賀） / 『金星』の作者</p>
+              <p class="text-slate-300 font-bold text-sm leading-relaxed mb-6 tracking-wider">
+                惨劇の発生時、客席で全てを目撃していた作家。社会を震撼させたこの事件を虚構の小説として書き上げる。絶望の中に一筋の救いの光を見出そうとする。
+              </p>
+
+              <!-- 家庭悲劇 -->
+              <div class="bg-slate-950 rounded-xl p-4 border border-slate-800 mt-auto">
+                <h4 class="text-xs font-black text-slate-500 mb-3 tracking-widest flex items-center gap-2">
+                  <i data-lucide="users" class="w-4 h-4"></i> 金谷家の暗い影
+                </h4>
+                <ul class="text-sm font-bold text-slate-400 space-y-2 tracking-wider">
+                  <li>彼女もまた深い傷を負った「宗教2世」。</li>
+                  <li><span class="text-amber-400 font-black">母親：</span>同じく愛光教会の熱心な信者。</li>
+                  <li class="text-slate-500 italic mt-2">（虚構と真実が交錯する中、執筆を通してこの悲劇を繋ぎ合わせ、理解しようと試みる）</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+
+        </div>
+
+        <!-- 底部連結：兩人的宿命 / Bottom: The Bond -->
+        <div class="w-full max-w-2xl bg-gradient-to-r from-slate-900 via-slate-800 to-slate-900 border border-slate-700 rounded-2xl p-6 text-center shadow-2xl relative mt-4">
+          <div class="absolute -top-4 left-1/2 -translate-x-1/2 bg-slate-950 px-4 py-1 rounded-full border border-slate-600 flex items-center gap-2 whitespace-nowrap">
+            <i data-lucide="link" class="w-4 h-4 text-amber-400"></i>
+            <span class="text-xs font-black text-amber-400 tracking-widest">運命の7つの交差点</span>
+          </div>
+          
+          <p class="text-slate-300 font-bold text-sm leading-relaxed mt-4 tracking-wider">
+            <span class="text-white font-black">暁（あかつき）</span>と<span class="text-white font-black">金星（きんせい）</span>。<br>
+            二人はそれぞれ「宗教2世」の苦しみを背負っているが、長い人生の中で<strong class="text-amber-400 text-lg mx-1">7</strong>つの運命的な出会いを果たしている。
+          </p>
+          
+          <div class="flex flex-wrap justify-center gap-2 mt-4 text-xs font-black text-slate-400">
+            <span class="bg-slate-950 px-3 py-1 rounded border border-slate-800"># 『黒蜥蜴』の秘密の共有</span>
+            <span class="bg-slate-950 px-3 py-1 rounded border border-slate-800"># 教会会場から逃げ出した時のカフェオレ</span>
+            <span class="bg-slate-950 px-3 py-1 rounded border border-slate-800"># 自転車のパンクによる偶然の出会い</span>
+            <span class="bg-slate-950 px-3 py-1 rounded border border-slate-800"># 図書館での再会</span>
+          </div>
+          
+          <p class="text-slate-500 font-bold text-xs mt-4 tracking-widest">
+            たとえ果てしない暗闇の中にいても、自分を理解してくれる人が一人でもいれば、それは生きていくための微かな光になるのかもしれない。
+          </p>
+        </div>
+
+      </div>
+    </div>
+  </div>
+
+  <!-- 初始化 Lucide Icons -->
+  <script>
+    lucide.createIcons();
+  </script>
+</body>
+</html>
+<script>
+// Error handling
+window.onerror = function(msg, url, line, col, error) {
+  console.error('Error:', msg, 'at line', line);
+  return false;
+};
+
+
+</script>
+</body>
+</html>
